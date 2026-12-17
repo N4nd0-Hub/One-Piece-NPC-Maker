@@ -2,6 +2,12 @@
 
 Editor independente de NPCs, companheiros, criaturas e encontros. Abra `index.html` no navegador ou use a publicação do GitHub Pages. Sem instalação ou etapa de compilação.
 
+## Base OP RPG 2.1
+
+- **Editar ficha → Perfil → Base OP RPG 2.1:** escolha Estilo de Combate, espécie e Akuma no Mi (Paramecia, Logia, Zoan Comum, Ancestral ou Mítica) do Livro do Jogador 2.1. O resumo mostra dado de vida, salvaguardas, PV pelo livro, PP (4 por nível, +1 por nível de Usuário Ínsito), CD e o que o fruto concede no nível atual. **Aplicar base 2.1…** abre uma revisão com o que vai mudar; para ameaças e chefes, PV, PP e CD ficam desmarcados porque o Guia costuma ditar esses números.
+- **Técnicas com grau:** cada técnica pode ter grau (1º–7º) ou ser Técnica Auxiliar. O editor avisa quando custo, quantidade de dados ou nível passam dos limites do capítulo 6 (grau × 2 PP, grau × 2 dados, níveis 1/3/6/9/12/16/20).
+- **Modelo Cassian Navarro:** ameaça ND 8, Lunariano Usuário Ínsito com Tori-Tori no Mi: Modelo Huma.
+
 ## Ferramentas do Guia do Narrador
 
 - **Nova ficha → Criatura pelo Guia:** base de ND 0–30 das tabelas de OP RPG 2.0.3 (pp. 124–126), com revisão antes de aplicar PV, PP, CR, CD e proficiência. O nível do personagem continua independente do ND.
